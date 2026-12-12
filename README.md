@@ -30,6 +30,8 @@ An attendance management system built on **Oracle Database** and **Oracle APEX**
 | `sql/12_update_student_phones.sql` | Phone number updates for the sample students |
 | `sql/04_queries.sql` | Sample queries (categories A–E); run any time after the data |
 
+`apex/f167853_EWU_Attendance.sql` is the exported APEX application (App Builder → Import to install it).
+
 `app/` holds the JavaScript and CSS of the two custom APEX pages (Take Attendance and Attendance Record).
 
 ## Attendance rule
